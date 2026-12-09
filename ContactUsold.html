@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lightning Out Ryobi Contact Us Form</title>
+    <script  type='text/javascript' src='https://tti-emea--ksdev.sandbox.my.site.com/ContactUs/lightning/lightning.out.js'></script>
+</head>
+<body>
+    <div id="container"></div>
+
+    <script>
+        $Lightning.use("c:contactUsFormApp", 
+            function() {
+                $Lightning.createComponent(
+                    "lightning:flow", 
+                    {},
+                    "container",
+                    function(component) {
+                        component.startFlow("Case_ContactUsForm");
+                    }
+                );
+            },
+            "https://tti-emea--ksdev.sandbox.my.site.com/ContactUs"
+        );
+    </script>
+</body>
+</html>
